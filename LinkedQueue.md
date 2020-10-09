@@ -6,7 +6,8 @@ Interfaces: IQueue<T>
 
 ## Enqueue(T)
 Adds an element at the end of the Queue.
-> MyLinkedQueue.Enqueue("So i'm the last here huh?");
+> ```C#
+MyLinkedQueue.Enqueue("So i'm the last here huh?");```
   
 Time complexity: **O(1)**.
   
